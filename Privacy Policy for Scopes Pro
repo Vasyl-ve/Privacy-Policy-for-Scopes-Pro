@@ -1,0 +1,41 @@
+Privacy Policy for Scopes Pro
+Last Updated: February 3, 2026
+
+1. Introduction
+This Privacy Policy explains how Scopes Pro ("we," "us," or "our"), a browser extension developed by Vasyl Trofimov, handles user information. We are committed to protecting your privacy and ensuring a secure experience while using our video analysis tools.
+
+2. Information We Collect
+To provide our services, we collect a minimal amount of information:
+
+
+Identity Information: When you sign in via Google, we collect your email address and basic profile information provided by Google OAuth2.
+
+
+
+Local Storage Data: We save your interface preferences (such as window position, scale, and tool visibility) locally on your device using chrome.storage.local.
+
+3. How We Use Your Information
+
+Authentication: Your email is used solely to verify your identity against our "allowed users" list (White-list) in Firebase Firestore to grant access to the extension's features.
+
+
+
+User Experience: Local settings are used to maintain your workspace layout across browser sessions.
+
+No Video Data Collection: Although the extension analyzes video frames to generate Waveform and Vectorscope displays, no video content, images, or metadata are ever collected, stored, or transmitted to our servers. All processing happens locally in your browser's memory.
+
+4. Data Storage and Security
+
+Authentication Data: Email verification is handled securely via Firebase (a Google service).
+
+
+Local Data: Your preferences remain on your local machine and are cleared if you uninstall the extension or clear your browser data.
+
+5. Third-Party Sharing
+We do not sell, trade, or otherwise transfer your personal information to third parties. We do not use your data for marketing or advertising purposes.
+
+6. Changes to This Policy
+We may update this Privacy Policy from time to time. We encourage users to check this page periodically for any changes.
+
+7. Contact Us
+If you have any questions about this Privacy Policy, please contact the author: Vasyl Trofimov.
